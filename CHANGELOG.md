@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v4.0.0](https://github.com/voxpupuli/puppet-otelcol/tree/v4.0.0) (2026-12-18)
+
+[Full Changelog](https://github.com/voxpupuli/puppet-otelcol/compare/v3.1.0...v4.0.0)
+
+**Breaking changes:**
+
+- drop suport for Debian 11, Scientific 7, Scientific 8, CentOS 8 [\#61](https://github.com/voxpupuli/puppet-otelcol/pull/61) ([TheMeier](https://github.com/TheMeier))
+
+**Implemented enhancements:**
+
+- feat: use Stdlib::Ensure::Package for package\_ensure [\#60](https://github.com/voxpupuli/puppet-otelcol/pull/60) ([TheMeier](https://github.com/TheMeier))
+- puppetlabs/concat: Allow 10.x [\#58](https://github.com/voxpupuli/puppet-otelcol/pull/58) ([bastelfreak](https://github.com/bastelfreak))
+- puppetlabs/stdlib: Allow 10.x [\#57](https://github.com/voxpupuli/puppet-otelcol/pull/57) ([bastelfreak](https://github.com/bastelfreak))
+- Update requirements to allow OpenVox 9 [\#56](https://github.com/voxpupuli/puppet-otelcol/pull/56) ([sebastianrakel](https://github.com/sebastianrakel))
+
 ## [v3.1.0](https://github.com/voxpupuli/puppet-otelcol/tree/v3.1.0) (2026-07-07)
 
 [Full Changelog](https://github.com/voxpupuli/puppet-otelcol/compare/v3.0.0...v3.1.0)
