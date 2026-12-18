@@ -60,7 +60,7 @@ class otelcol (
   String[1] $localpath_archive,
   String[1] $archive_version,
   Stdlib::Filemode $config_file_mode,
-  Enum['present','absent','installed','latest']  $package_ensure       = 'installed',
+  Stdlib::Ensure::Package $package_ensure        = 'installed',
   String  $service_name                          = $package_name,
   Boolean $service_configcheck                   = true,
   String  $environment_file                      = "/etc/${package_name}/${package_name}.conf",
