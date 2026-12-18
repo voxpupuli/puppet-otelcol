@@ -90,7 +90,7 @@ Default value: `'otelcol'`
 
 ##### <a name="-otelcol--package_ensure"></a>`package_ensure`
 
-Data type: `Enum['present','absent','installed','latest']`
+Data type: `Stdlib::Ensure::Package`
 
 Ensure for the package
 
